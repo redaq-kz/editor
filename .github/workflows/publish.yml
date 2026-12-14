@@ -1,6 +1,5 @@
 # A tag vX.Y.Z publishes that version to npm. No token is stored: npm trusts this workflow
 # (npmjs.com → @redaq/editor → Settings → Trusted publisher: redaq-kz/editor, publish.yml).
-# The very first version is published by hand, the package must exist before npm can trust it.
 name: publish
 on:
   push:
