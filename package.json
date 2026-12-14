@@ -1,0 +1,83 @@
+{
+  "name": "@redaq/editor",
+  "version": "0.1.0",
+  "description": "Redaq document, spreadsheet and presentation editors in your web app: browser, React, Vue and the server side of the integration",
+  "license": "MIT",
+  "author": "VERYO (https://redaq.kz)",
+  "homepage": "https://redaq.kz/docs/integration",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/redaq-kz/editor.git"
+  },
+  "bugs": "https://github.com/redaq-kz/editor/issues",
+  "keywords": [
+    "redaq",
+    "document-editor",
+    "docx",
+    "xlsx",
+    "pptx",
+    "office",
+    "react",
+    "vue",
+    "self-hosted"
+  ],
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "default": "./index.js"
+    },
+    "./react": {
+      "types": "./react.d.ts",
+      "default": "./react.js"
+    },
+    "./vue": {
+      "types": "./vue.d.ts",
+      "default": "./vue.js"
+    },
+    "./server": {
+      "types": "./server.d.ts",
+      "default": "./server.js"
+    }
+  },
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "react.js",
+    "react.d.ts",
+    "vue.js",
+    "vue.d.ts",
+    "server.js",
+    "server.d.ts"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "vue": ">=3.3"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    },
+    "vue": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "bun test && tsc -p test"
+  },
+  "devDependencies": {
+    "@happy-dom/global-registrator": "^21.0.4",
+    "@types/react": "18",
+    "react": "18",
+    "react-dom": "18",
+    "typescript": "^7.0.2",
+    "vue": "3"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
